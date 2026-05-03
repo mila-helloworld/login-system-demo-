@@ -1,0 +1,79 @@
+GIT COMMANDS USED IN THIS ASSIGNMENT
+=====================================
+
+STEP 1: Local Repository Setup
+-------------------------------
+mkdir login-system-demo
+    Creates a new project folder on the local machine.
+
+cd login-system-demo
+    Changes into the project folder so subsequent commands operate inside it.
+
+git init
+    Initializes a new empty Git repository inside the current folder.
+
+git status
+    Shows the current state of the working tree and staging area
+    (which files are tracked, untracked, modified, or staged).
+
+git branch -m main
+    Renames the current branch from master to main.
+
+
+STEP 2: Git Workflow Execution
+-------------------------------
+git add index.html about.html
+    Stages the listed files so they will be included in the next commit.
+
+git commit -m "Initial commit: add index.html and about.html"
+    Records the staged changes as a new commit with the given message.
+
+git log --oneline
+    Displays the commit history in a compact, one-line-per-commit format.
+
+git checkout -b feature
+    Creates a new branch called feature and switches to it in one step.
+
+git branch
+    Lists all local branches; the current branch is marked with an asterisk.
+
+git checkout main
+    Switches the working directory back to the main branch.
+
+git merge feature
+    Integrates the changes from the feature branch into the current branch (main).
+
+git log --oneline --graph --all --decorate
+    Shows the commit history of all branches as a graph, including branch
+    and tag labels next to each commit.
+
+
+STEP 3: .gitignore Implementation
+----------------------------------
+cat > .gitignore
+    Creates the .gitignore file and writes the patterns to be ignored
+    (in this case: *.log files and the temp/ folder).
+
+
+STEP 4: Undo Operation
+-----------------------
+git reset --soft HEAD~1
+    Undoes the most recent commit while keeping the file changes staged
+    in the working directory, so no work is lost.
+
+
+STEP 5: GitHub Integration
+---------------------------
+git remote add origin https://github.com/mila-helloworld/login-system-demo-.git
+    Connects the local repository to a remote GitHub repository
+    by registering it under the alias "origin".
+
+git remote -v
+    Displays the configured remote repositories and their URLs.
+
+git push -u origin main
+    Uploads the main branch to the remote repository and sets it
+    as the upstream branch for future push and pull operations.
+
+git push origin feature
+    Uploads the feature branch to the remote repository.
